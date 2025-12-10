@@ -1,0 +1,286 @@
+{
+    "questions": [
+    {
+        "id": "p5-001",
+        "part": "Part 5",
+        "question": "The new policy will be effective ____ next Monday.",
+        "choices": ["from", "at", "on", "by"],
+        "correctIndex": 0,
+        "explanation": "\"effective from next Monday\" が自然な表現。"
+    },
+    {
+        "id": "p5-002",
+        "part": "Part 5",
+        "question": "Employees are required to submit expense reports ____ five days of their trip.",
+        "choices": ["within", "between", "during", "until"],
+        "correctIndex": 0,
+        "explanation": "\"within five days\"（5日以内に）が正解。"
+    },
+    {
+        "id": "p5-003",
+        "part": "Part 5",
+        "question": "Mr. Tanaka was promoted to sales manager ____ his outstanding performance.",
+        "choices": ["because", "since", "due to", "although"],
+        "correctIndex": 2,
+        "explanation": "\"due to\" は名詞句を導く前置詞で適切。"
+    },
+    {
+        "id": "p5-004",
+        "part": "Part 5",
+        "question": "All applicants must provide references from their previous employers ____ the interview.",
+        "choices": ["beside", "before", "after", "during"],
+        "correctIndex": 1,
+        "explanation": "面接の前に提出するので \"before\" が正解。"
+    },
+    {
+        "id": "p5-005",
+        "part": "Part 5",
+        "question": "The company’s profits have increased steadily ____ the past three years.",
+        "choices": ["at", "on", "over", "by"],
+        "correctIndex": 2,
+        "explanation": "\"over the past three years\"（過去3年間にわたり）が自然。"
+    },
+    {
+        "id": "p5-006",
+        "part": "Part 5",
+        "question": "The CEO emphasized the importance of teamwork ____ the annual meeting.",
+        "choices": ["on", "at", "to", "for"],
+        "correctIndex": 1,
+        "explanation": "\"at the meeting\"（会議で）が正しい前置詞。"
+    },
+    {
+        "id": "p5-007",
+        "part": "Part 5",
+        "question": "The marketing team will launch a new campaign ____ attract younger customers.",
+        "choices": ["in order to", "so that", "because", "for"],
+        "correctIndex": 0,
+        "explanation": "\"in order to\" は目的を表す不定詞で「〜するために」。"
+    },
+    {
+        "id": "p5-008",
+        "part": "Part 5",
+        "question": "All company vehicles must be inspected ____ a certified mechanic.",
+        "choices": ["by", "of", "from", "to"],
+        "correctIndex": 0,
+        "explanation": "受動態の行為者は \"by\" を使う。"
+    },
+    {
+        "id": "p5-009",
+        "part": "Part 5",
+        "question": "The new software is designed to be compatible ____ most operating systems.",
+        "choices": ["for", "on", "to", "with"],
+        "correctIndex": 3,
+        "explanation": "\"compatible with\"（〜と互換性がある）が正しい。"
+    },
+    {
+        "id": "p5-010",
+        "part": "Part 5",
+        "question": "The factory will be closed next week ____ regular maintenance.",
+        "choices": ["because", "because of", "due", "since"],
+        "correctIndex": 1,
+        "explanation": "\"because of\" は名詞句を導く前置詞。"
+        },
+        {
+        "id": "p5-011",
+        "part": "Part 5",
+        "question": "We need to hire more staff to keep up ____ increasing demand.",
+        "choices": ["for", "with", "to", "by"],
+        "correctIndex": 1,
+        "explanation": "\"keep up with\"（〜に遅れずついていく）。"
+        },
+        {
+        "id": "p5-012",
+        "part": "Part 5",
+        "question": "The conference room can accommodate up to fifty people ____ once.",
+        "choices": ["at", "on", "for", "in"],
+        "correctIndex": 0,
+        "explanation": "\"at once\" は「同時に」。"
+        },
+        {
+        "id": "p5-013",
+        "part": "Part 5",
+        "question": "Please make sure all forms are filled out completely ____ submitting them.",
+        "choices": ["after", "before", "while", "during"],
+        "correctIndex": 1,
+        "explanation": "提出する前に記入するので \"before\"。"
+        },
+        {
+        "id": "p5-014",
+        "part": "Part 5",
+        "question": "The meeting was postponed ____ the CEO’s sudden illness.",
+        "choices": ["because", "due to", "so", "by"],
+        "correctIndex": 1,
+        "explanation": "\"due to\" は名詞句を導く前置詞。"
+        },
+        {
+        "id": "p5-015",
+        "part": "Part 5",
+        "question": "The report must be submitted no later than Friday, ____?",
+        "choices": ["is it", "isn't it", "mustn't it", "shouldn't it"],
+        "correctIndex": 2,
+        "explanation": "助動詞 \"must\" の付加疑問は \"mustn't it\"。"
+        },
+        {
+        "id": "p5-016",
+        "part": "Part 5",
+        "question": "Ms. Suzuki has been working here ____ she graduated from college.",
+        "choices": ["since", "for", "during", "until"],
+        "correctIndex": 0,
+        "explanation": "\"since she graduated\"（〜して以来）で現在完了と相性が良い。"
+        },
+        {
+        "id": "p5-017",
+        "part": "Part 5",
+        "question": "All personal items must be removed from the desk ____ leaving the office.",
+        "choices": ["before", "after", "since", "while"],
+        "correctIndex": 0,
+        "explanation": "退社する前に片付けるので \"before\"。"
+        },
+        {
+        "id": "p5-018",
+        "part": "Part 5",
+        "question": "The new model performs better and is ____ expensive than the old one.",
+        "choices": ["less", "few", "little", "lower"],
+        "correctIndex": 0,
+        "explanation": "比較の対象が形容詞なら \"less expensive\" が自然。"
+        },
+        {
+        "id": "p5-019",
+        "part": "Part 5",
+        "question": "The manager asked the team to complete the project ____ the end of the month.",
+        "choices": ["until", "by", "on", "at"],
+        "correctIndex": 1,
+        "explanation": "\"by the end of the month\"（月末までに）。"
+        },
+        {
+        "id": "p5-020",
+        "part": "Part 5",
+        "question": "The job requires someone who can work independently ____ supervision.",
+        "choices": ["under", "without", "by", "to"],
+        "correctIndex": 1,
+        "explanation": "\"without supervision\"（監督なしで）。"
+        },
+        {
+        "id": "p5-021",
+        "part": "Part 5",
+        "question": "We are pleased to announce the appointment of Ms. Park ____ director of operations.",
+        "choices": ["as", "for", "to", "by"],
+        "correctIndex": 0,
+        "explanation": "\"appoint A as B\"（AをBに任命する）。"
+        },
+        {
+        "id": "p5-022",
+        "part": "Part 5",
+        "question": "Please contact the HR department if you have any questions ____ the policy.",
+        "choices": ["about", "for", "by", "at"],
+        "correctIndex": 0,
+        "explanation": "\"questions about〜\" が正しいコロケーション。"
+        },
+        {
+        "id": "p5-023",
+        "part": "Part 5",
+        "question": "The shipment was delayed ____ heavy rain.",
+        "choices": ["because", "although", "due to", "since"],
+        "correctIndex": 2,
+        "explanation": "\"due to\" は原因を表す前置詞で自然。"
+        },
+        {
+        "id": "p5-024",
+        "part": "Part 5",
+        "question": "The new guidelines are intended to make the process more ____.",
+        "choices": ["efficient", "efficiency", "efficacy", "effect"],
+        "correctIndex": 0,
+        "explanation": "形容詞 \"efficient\"（効率的な）が正しい。"
+        },
+        {
+        "id": "p5-025",
+        "part": "Part 5",
+        "question": "The seminar will focus ____ recent trends in digital marketing.",
+        "choices": ["on", "in", "for", "at"],
+        "correctIndex": 0,
+        "explanation": "\"focus on\" が正しい表現。"
+        },
+        {
+        "id": "p5-026",
+        "part": "Part 5",
+        "question": "The final decision will be made by the board of directors ____ next week.",
+        "choices": ["at", "on", "by", "before"],
+        "correctIndex": 2,
+        "explanation": "\"by next week\"（来週までに）。"
+        },
+        {
+        "id": "p5-027",
+        "part": "Part 5",
+        "question": "To increase productivity, the company decided to invest ____ new equipment.",
+        "choices": ["in", "for", "to", "on"],
+        "correctIndex": 0,
+        "explanation": "\"invest in\" が正しい熟語。"
+        },
+        {
+        "id": "p5-028",
+        "part": "Part 5",
+        "question": "All employees must wear ID badges while they are ____ company premises.",
+        "choices": ["at", "in", "on", "into"],
+        "correctIndex": 2,
+        "explanation": "\"on the premises\"（敷地内で）。"
+        },
+        {
+        "id": "p5-029",
+        "part": "Part 5",
+        "question": "The accounting department is responsible ____ preparing the annual report.",
+        "choices": ["to", "for", "with", "at"],
+        "correctIndex": 1,
+        "explanation": "\"be responsible for〜\"（〜の責任がある）。"
+        },
+        {
+        "id": "p5-030",
+        "part": "Part 5",
+        "question": "The new employee quickly adapted ____ the company culture.",
+        "choices": ["for", "on", "to", "with"],
+        "correctIndex": 2,
+        "explanation": "\"adapt to\"（〜に適応する）が正しい。"
+        },
+        {
+        "id": "p6_1",
+        "part": "Part 6",
+        "question": "Questions 1–2 refer to the following e-mail.\n\nTo: All Employees\nFrom: IT Department\nSubject: System Maintenance\n\nPlease be informed that the company network will be unavailable this Saturday from 9 a.m. to 3 p.m. During this time, we will ____ the servers to improve security and performance.",
+        "choices": ["repair", "replace", "upgrade", "cancel"],
+        "correctIndex": 2,
+        "explanation": "文脈は『セキュリティと性能を向上させるためにサーバーを〜する』。最も自然なのは upgrade（性能向上のための更新）。"
+        },
+        {
+        "id": "p6_2",
+        "part": "Part 6",
+        "question": "Questions 3–4 refer to the following notice.\n\nStarting next month, the company cafeteria will extend its opening hours. Employees will be able to have dinner until 8 p.m., which will be especially convenient for those who ____ late.",
+        "choices": ["work", "works", "worked", "are work"],
+        "correctIndex": 0,
+        "explanation": "those who のあとは動詞の原形 work。関係代名詞節の中で三単現の s は不要。"
+        },
+        {
+        "id": "p7_1",
+        "part": "Part 7",
+        "question": "Questions 1-2 refer to the following notice.\n\nGrand Opening of Riverside Bookstore\n\nWe are pleased to announce the grand opening of Riverside Bookstore on April 15. To celebrate, all customers will receive a 20 percent discount on any purchase made during the first week. The store will be open from 10 a.m. to 8 p.m., Monday through Saturday.\n\nWhat is the main purpose of this notice?",
+        "choices": [
+            "To inform customers about a new store",
+            "To apologize for closing a bookstore",
+            "To explain changes to store employees",
+            "To request feedback from customers"
+        ],
+        "correctIndex": 0,
+        "explanation": "内容は新しい書店のオープンとキャンペーンの案内 → 目的は『新しい店について知らせること』。"
+        },
+        {
+        "id": "p7_2",
+        "part": "Part 7",
+        "question": "Questions 3-4 refer to the following e-mail.\n\nDear Ms. Tanaka,\n\nThank you for your interest in our training workshop. As requested, I have attached the schedule and registration form to this e-mail. Please complete the form and send it back to us by May 10 so that we can ____ your seat.\n\nSincerely,\nKaren Lee\nTraining Coordinator\n\nWhat are readers asked to do?",
+        "choices": [
+            "Call the coordinator to confirm the date",
+            "Return a completed form by a certain date",
+            "Visit the office to pay the fee in cash",
+            "Bring the schedule on the day of the workshop"
+        ],
+        "correctIndex": 1,
+        "explanation": "『フォームに記入して 5 月 10 日までに送り返してほしい』とあるので、返送を求めている内容。"
+        }
+                ]
+}
